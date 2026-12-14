@@ -154,9 +154,9 @@ export default function Home() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="mb-5 text-[11px] uppercase tracking-[0.2em] text-[#5A5955]"
+              className="mb-5 text-[11px] uppercase tracking-[0.2em] text-[#8A867F]"
             >
-              Hard-to-Manage Hair Specialist · Lower East Side NYC
+              Thick, curly &amp; stubborn hair · Orchard St, Lower East Side
             </motion.p>
 
             <motion.h1
@@ -267,7 +267,7 @@ export default function Home() {
                       loading={index < 2 ? "eager" : "lazy"}
                     />
                   </div>
-                  <figcaption className="mt-3 text-[10px] uppercase tracking-[0.18em] text-[#5A5955] transition duration-[400ms] group-hover:text-[#E8E6E1] sm:text-[11px]">
+                  <figcaption className="mt-3 text-[10px] uppercase tracking-[0.18em] text-[#8A867F] transition duration-[400ms] group-hover:text-[#E8E6E1] sm:text-[11px]">
                     {img.caption}
                   </figcaption>
                 </figure>
@@ -324,7 +324,7 @@ export default function Home() {
                   </div>
                   <div className="flex items-center gap-3 md:flex-col md:items-start md:gap-0">
                     <p className="text-[15px] font-light text-[#E8E6E1]">{service.price}</p>
-                    <p className="text-[11px] text-[#5A5955]">{service.time}</p>
+                    <p className="text-[11px] text-[#8A867F]">{service.time}</p>
                   </div>
                   <p className={`max-w-[520px] text-[13px] font-light leading-[1.8] text-[#9A9690] ${service.description ? "" : "hidden md:block"}`}>
                     {service.description}
@@ -371,7 +371,7 @@ export default function Home() {
             {["15 Years Experience", "155 Orchard Street, New York, NY 10002", "Hair + Portraits"].map((stat) => (
               <span
                 key={stat}
-                className="text-center text-[10px] uppercase tracking-[0.2em] text-[#5A5955] sm:px-10"
+                className="text-center text-[10px] uppercase tracking-[0.2em] text-[#8A867F] sm:px-10"
               >
                 {stat}
               </span>
@@ -382,10 +382,10 @@ export default function Home() {
         {/* ── Marquee ────────────────────────────────────── */}
         <div className="overflow-hidden border-y border-white/[0.04] bg-[#111110] py-3">
           <div className="animate-marquee flex w-max whitespace-nowrap">
-            <span className="px-10 text-[11px] uppercase tracking-[0.2em] text-[#5A5955]">
+            <span className="px-10 text-[11px] uppercase tracking-[0.2em] text-[#8A867F]">
               {marqueeContent}
             </span>
-            <span className="px-10 text-[11px] uppercase tracking-[0.2em] text-[#5A5955]" aria-hidden="true">
+            <span className="px-10 text-[11px] uppercase tracking-[0.2em] text-[#8A867F]" aria-hidden="true">
               {marqueeContent}
             </span>
           </div>
@@ -485,7 +485,7 @@ export default function Home() {
                       loading="lazy"
                     />
                   </div>
-                  <figcaption className="mt-3 text-[10px] uppercase tracking-[0.18em] text-[#5A5955] transition duration-[400ms] group-hover:text-[#E8E6E1] sm:text-[11px]">
+                  <figcaption className="mt-3 text-[10px] uppercase tracking-[0.18em] text-[#8A867F] transition duration-[400ms] group-hover:text-[#E8E6E1] sm:text-[11px]">
                     {img.caption}
                   </figcaption>
                 </figure>
@@ -522,7 +522,7 @@ export default function Home() {
       <StickyMobileCTA />
 
       {/* ── Footer ───────────────────────────────────────── */}
-      <footer className="mx-auto flex max-w-7xl flex-col gap-6 border-t border-white/[0.04] bg-[#111110] px-5 pb-24 pt-10 text-[12px] text-[#5A5955] md:flex-row md:items-center md:justify-between md:px-10 md:pb-10">
+      <footer className="mx-auto flex max-w-7xl flex-col gap-6 border-t border-white/[0.04] bg-[#111110] px-5 pb-24 pt-10 text-[12px] text-[#8A867F] md:flex-row md:items-center md:justify-between md:px-10 md:pb-10">
         <div>
           <p className="text-[13px] text-[#E8E6E1]">Samuel Bullen · Lower East Side NYC</p>
           <p className="mt-2 text-[11px] tracking-[0.05em]">
