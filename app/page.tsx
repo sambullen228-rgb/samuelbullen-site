@@ -58,7 +58,8 @@ const services = [
     price: "$280",
     time: "90 min",
     badge: null,
-    description: null,
+    description:
+      "A full haircut plus a shine gloss to boost shine, smooth the surface and refresh tone. Includes consultation, wash, cut and styling.",
     href: HAIRCUT_GLOSS_URL,
   },
   {
@@ -75,7 +76,8 @@ const services = [
     price: "$150",
     time: "45 min",
     badge: null,
-    description: null,
+    description:
+      "A wash and blowout styled for your texture. Good for an event, photos, or just a great hair day.",
     href: BLOWOUT_URL,
   },
   {
@@ -83,7 +85,8 @@ const services = [
     price: "$50",
     time: "20 min",
     badge: null,
-    description: null,
+    description:
+      "A quick gloss treatment for shine, softness and refreshed tone. Book on its own or add it to a cut.",
     href: SHINE_GLOSS_URL,
   },
 ];
@@ -93,7 +96,7 @@ const workImages = [
   { src: "/images/hair/hair-6.jpg", alt: "defined curly haircut with volume and structure", caption: "Defined curls" },
   { src: "/images/hair/hair-1.jpg", alt: "soft blonde bob with natural movement", caption: "Soft movement" },
   { src: "/images/hair/hair-3.jpg", alt: "creative textured curly haircut with personality", caption: "Creative texture" },
-  { src: "/images/hair/hair-4.jpg", alt: "lived-in blonde haircut in SoHo NYC", caption: "Real-world wear" },
+  { src: "/images/hair/hair-4.jpg", alt: "lived-in blonde haircut in NYC", caption: "Real-world wear" },
   { src: "/images/hair/hair-5.jpg", alt: "soft curly haircut with natural movement", caption: "Clean shape" },
   { src: "/images/hair/hair-7.jpg", alt: "sharp bob haircut with precise structure", caption: "Precision cut" },
 ];
@@ -107,7 +110,7 @@ const portraitImages = [
   { src: "/images/portraits/portrait-6.jpg", alt: "wet blonde textured close-up portrait", caption: "Texture study" },
 ];
 
-const marqueeContent = "RAZOR CUTTING · HARD-TO-MANAGE HAIR · SOHO · TEXTURE CONTROL · LIVED-IN CUTS · 15 YEARS EXPERIENCE · ";
+const marqueeContent = "RAZOR CUTTING · HARD-TO-MANAGE HAIR · LOWER EAST SIDE · TEXTURE CONTROL · LIVED-IN CUTS · 15 YEARS EXPERIENCE · ";
 
 export default function Home() {
   const [urgencyDismissed, setUrgencyDismissed] = useState(false);
@@ -148,7 +151,7 @@ export default function Home() {
         {/* ── Hero ───────────────────────────────────────── */}
         <section
           id="top"
-          className="mx-auto flex max-w-7xl items-center px-5 pb-8 pt-6 md:min-h-[80svh] md:items-end md:justify-between md:px-10 md:pb-14 md:pt-12"
+          className="mx-auto flex max-w-7xl flex-col gap-8 px-5 pb-8 pt-6 md:flex-row md:min-h-[80svh] md:items-end md:justify-between md:px-10 md:pb-14 md:pt-12"
         >
           <div className="max-w-3xl">
             <motion.p
@@ -157,7 +160,7 @@ export default function Home() {
               transition={{ duration: 0.5 }}
               className="mb-5 text-[11px] uppercase tracking-[0.2em] text-[#5A5955]"
             >
-              Hard-to-Manage Hair Specialist · SoHo NYC
+              Hard-to-Manage Hair Specialist · Lower East Side NYC
             </motion.p>
 
             <motion.h1
@@ -175,7 +178,7 @@ export default function Home() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="sr-only"
             >
-              SoHo NYC hairstylist specializing in hard-to-manage hair, texture, and natural movement.
+              Lower East Side NYC hairstylist specializing in hard-to-manage hair, texture, and natural movement.
             </motion.p>
 
             <motion.p
@@ -219,15 +222,17 @@ export default function Home() {
             initial={{ opacity: 0, scale: 0.98 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="hidden shrink-0 md:block"
+            className="w-full shrink-0 md:w-auto"
           >
-            <div className="aspect-[3/4] w-[300px] overflow-hidden bg-[#1A1918] lg:w-[380px]">
+            <div className="relative aspect-[841/1024] w-full overflow-hidden bg-[#1A1918] md:w-[340px] lg:w-[420px]">
               <img
-                src="/images/me.jpg"
-                alt="Samuel Bullen hairstylist working with client in SoHo NYC"
+                src="/images/hair/hair-8.jpg"
+                alt="Before and after haircut by Samuel Bullen: long heavy hair to a textured shag"
                 className="h-full w-full object-cover"
-                style={{ objectPosition: "center 20%" }}
               />
+              <div className="absolute left-3 top-3 rounded-sm bg-[#111110]/80 px-2 py-1 text-[10px] uppercase tracking-wider text-[#E8E6E1] backdrop-blur">
+                Before / After
+              </div>
             </div>
           </motion.div>
         </section>
@@ -443,8 +448,8 @@ export default function Home() {
                   Natural, intentional, and directed so you are not left guessing.
                 </p>
               </div>
-              <a href="mailto:sambullen228@gmail.com?subject=Portrait%20Inquiry" className="btn-secondary shrink-0">
-                Inquire About Portraits
+              <a href="https://photo.samuelbullen.com" target="_blank" rel="noreferrer" className="btn-secondary shrink-0">
+                See the Portfolio
               </a>
             </div>
 
@@ -501,7 +506,7 @@ export default function Home() {
       {/* ── Footer ───────────────────────────────────────── */}
       <footer className="mx-auto flex max-w-7xl flex-col gap-6 border-t border-white/[0.04] bg-[#111110] px-5 pb-24 pt-10 text-[12px] text-[#5A5955] md:flex-row md:items-center md:justify-between md:px-10 md:pb-10">
         <div>
-          <p className="text-[13px] text-[#E8E6E1]">Samuel Bullen · SoHo / Downtown NYC</p>
+          <p className="text-[13px] text-[#E8E6E1]">Samuel Bullen · Lower East Side NYC</p>
           <p className="mt-2 text-[11px] tracking-[0.05em]">
             155 Orchard Street, New York, NY 10002
           </p>
