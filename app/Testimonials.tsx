@@ -6,7 +6,7 @@ const testimonials = [
   {
     quote: "Finally, someone who gets my thick hair. Every other stylist thins it too much or leaves it bulky. Sam found the exact balance.",
     name: "Sarah M.",
-    detail: "SoHo · Thick, wavy hair",
+    detail: "Thick, wavy hair",
     rating: 5,
   },
   {
