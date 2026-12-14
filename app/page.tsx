@@ -187,7 +187,7 @@ export default function Home() {
               transition={{ duration: 0.6, delay: 0.25 }}
               className="mt-6 max-w-lg text-[15px] leading-[1.65] text-[#9A9690] md:mt-8 md:text-[18px]"
             >
-              Hair is a fabric. When you understand how it behaves, everything gets easier. The right cut works with your texture instead of fighting it.
+              Hair is a fabric. Once you understand how yours behaves, everything gets easier. I'll cut with your texture, then show you how to use it to your advantage.
             </motion.p>
 
             {/* CTAs */}
