@@ -4,7 +4,6 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import StickyMobileCTA from "./StickyMobileCTA";
 import UrgencyBanner from "./UrgencyBanner";
-import TransformationFeature from "./TransformationFeature";
 
 const BOOKING_URL = "https://book.squareup.com/appointments/4xn7zibkrm3la6/location/L0XM0F8NRHB11/services";
 const NEW_CLIENT_HAIRCUT_URL = "https://book.squareup.com/appointments/4xn7zibkrm3la6/location/L0XM0F8NRHB11/services/HHBKQ7WSRX4G2IQCL2PPL6JU";
@@ -130,9 +129,6 @@ export default function Home() {
             SB
           </a>
           <nav className="flex gap-5 text-[10px] font-light uppercase tracking-[0.08em] text-[#E8E6E1] sm:gap-7 sm:text-[11px]">
-            <a href="#transformations" className="transition-colors duration-[400ms] hover:text-[#5A5955]">
-              Results
-            </a>
             <a href="#work" className="transition-colors duration-[400ms] hover:text-[#5A5955]">
               Work
             </a>
@@ -187,7 +183,7 @@ export default function Home() {
               transition={{ duration: 0.6, delay: 0.25 }}
               className="mt-6 max-w-lg text-[15px] leading-[1.65] text-[#9A9690] md:mt-8 md:text-[18px]"
             >
-              Hair is a fabric. Once you understand how yours behaves, everything gets easier. I'll cut with your texture, then show you how to use it to your advantage.
+              Hair is a fabric. Once you understand how yours behaves, everything gets easier. I&apos;ll cut with your texture, then show you how to use it to your advantage.
             </motion.p>
 
             {/* CTAs */}
@@ -344,8 +340,6 @@ export default function Home() {
           </motion.div>
         </section>
 
-        {/* ── Featured Transformation ────────────────────── */}
-        <TransformationFeature bookingUrl={BOOKING_URL} />
 
         {/* ── Meet Sam ───────────────────────────────────── */}
         <section className="mx-auto max-w-7xl px-5 pt-4 md:px-10">
