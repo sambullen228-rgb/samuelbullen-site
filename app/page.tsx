@@ -347,6 +347,30 @@ export default function Home() {
         {/* ── Featured Transformation ────────────────────── */}
         <TransformationFeature bookingUrl={BOOKING_URL} />
 
+        {/* ── Meet Sam ───────────────────────────────────── */}
+        <section className="mx-auto max-w-7xl px-5 pt-4 md:px-10">
+          <div className="grid items-center gap-8 border-t border-white/[0.04] pt-8 md:grid-cols-[minmax(0,380px)_1fr] md:gap-14">
+            <div className="aspect-[3/4] w-full overflow-hidden bg-[#1A1918]">
+              <img
+                src="/images/me.jpg"
+                alt="Samuel Bullen cutting hair live on stage"
+                className="h-full w-full object-cover"
+                style={{ objectPosition: "center 20%" }}
+              />
+            </div>
+            <div>
+              <p className="section-label mb-3">Meet Sam</p>
+              <h2 className="max-w-xl text-[28px] font-normal leading-[1.2] tracking-[-0.01em] md:text-[40px]">
+                15 years behind the chair. 10 in New York.
+              </h2>
+              <p className="mt-4 max-w-md text-[14px] leading-[1.7] text-[#9A9690]">
+                Razor and scissor work built around how your hair actually behaves, so the cut keeps working long after you leave.
+              </p>
+              <a href="#pricing" className="btn-secondary mt-6 inline-block">Book Now</a>
+            </div>
+          </div>
+        </section>
+
         {/* ── Credibility bar ────────────────────────────── */}
         <div className="mx-auto max-w-7xl px-5 py-10 md:px-10 md:py-14">
           <div className="flex flex-col items-center gap-5 sm:flex-row sm:justify-center sm:gap-0 sm:divide-x sm:divide-white/[0.04]">
