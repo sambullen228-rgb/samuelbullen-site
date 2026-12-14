@@ -106,7 +106,7 @@ const portraitImages = [
   { src: "/images/portraits/portrait-2.jpg", alt: "cinematic low light portrait seated pose", caption: "Cinematic mood" },
   { src: "/images/portraits/portrait-3.jpg", alt: "black and white short hair portrait", caption: "Black and white portrait" },
   { src: "/images/portraits/portrait-4.jpg", alt: "editorial portrait in leopard coat", caption: "Personality portrait" },
-  { src: "/images/portraits/portrait-5.jpg", alt: "portrait on SoHo balcony with city background", caption: "SoHo balcony" },
+  { src: "/images/portraits/portrait-5.jpg", alt: "portrait on a downtown NYC balcony with city background", caption: "Downtown balcony" },
   { src: "/images/portraits/portrait-6.jpg", alt: "wet blonde textured close-up portrait", caption: "Texture study" },
 ];
 
