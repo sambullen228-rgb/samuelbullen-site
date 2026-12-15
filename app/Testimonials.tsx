@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 
-const GOOGLE_MAPS_URL = "https://www.google.com/maps/place/Samuel+Bullen+Hairstylist/@40.7208825,-73.9890864,17z/data=!4m8!3m7!1s0x89c25947b55a96e7:0x6391233d1fc263d!8m2!3d40.7208825!4d-73.9890864!9m1!1b1";
+const GOOGLE_MAPS_URL = "https://www.google.com/maps?cid=448409651675670077";
 
 // Real Google reviews (excerpts, unedited wording)
 const testimonials = [
