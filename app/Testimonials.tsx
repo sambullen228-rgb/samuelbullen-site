@@ -2,23 +2,32 @@
 
 import { motion } from "framer-motion";
 
+const GOOGLE_MAPS_URL = "https://www.google.com/maps/place/Samuel+Bullen+Hairstylist/@40.7208825,-73.9890864,17z/data=!4m8!3m7!1s0x89c25947b55a96e7:0x6391233d1fc263d!8m2!3d40.7208825!4d-73.9890864!9m1!1b1";
+
+// Real Google reviews (excerpts, unedited wording)
 const testimonials = [
   {
-    quote: "Finally, someone who gets my thick hair. Every other stylist thins it too much or leaves it bulky. Sam found the exact balance.",
-    name: "Sarah M.",
-    detail: "Thick, wavy hair",
+    quote: "I came to him with single-length, pin straight hair down to my waist, always falling flat and he has shaped it back to life.",
+    name: "Danielle D.",
+    detail: "Google review",
     rating: 5,
   },
   {
-    quote: "I used to dread styling my hair. Now I know exactly what to do — and it takes 5 minutes. The education part of the cut changed everything.",
-    name: "Alex T.",
-    detail: "Lower East Side · Curly, unruly hair",
+    quote: "He walks you through products and styling techniques in an accessible way so you can have more great hair days. He really knows how to cut waves and curls, my waves have never looked better.",
+    name: "Jennifer O.",
+    detail: "Google review",
     rating: 5,
   },
   {
-    quote: "Best haircut I've ever had. It actually grows out well. I don't need to go back every 4 weeks to 'fix' it.",
-    name: "Jordan K.",
-    detail: "Brooklyn · Fine, flat hair",
+    quote: "He taught me how to treat and love my curly hair from day 1.",
+    name: "Rozhin R.",
+    detail: "Google review",
+    rating: 5,
+  },
+  {
+    quote: "Sam is a brilliant hairstylist who has been cutting my hair for nearly 10 years now. He takes his time to get every cut exactly right without making you feel rushed.",
+    name: "Laura M.",
+    detail: "Google review",
     rating: 5,
   },
 ];
@@ -49,13 +58,13 @@ export default function Testimonials() {
         transition={{ duration: 0.6 }}
       >
         <div className="mb-12 border-t border-white/[0.04] pt-8">
-          <p className="section-label mb-4">Client Proof</p>
+          <p className="section-label mb-4">5.0 ★ on Google</p>
           <h2 className="max-w-xl text-[28px] font-normal leading-[1.2] tracking-[-0.01em] md:text-[40px]">
             Hair that works — confirmed by people who live with it.
           </h2>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2">
           {testimonials.map((t, i) => (
             <motion.div
               key={i}
@@ -77,11 +86,19 @@ export default function Testimonials() {
                 <p className="text-[12px] font-medium uppercase tracking-wider text-[#E8E6E1]">
                   {t.name}
                 </p>
-                <p className="text-[11px] text-[#5A5955]">{t.detail}</p>
+                <p className="text-[11px] text-[#8A867F]">{t.detail}</p>
               </div>
             </motion.div>
           ))}
         </div>
+        <a
+          href={GOOGLE_MAPS_URL}
+          target="_blank"
+          rel="noreferrer"
+          className="btn-secondary mt-8 inline-block"
+        >
+          Read all reviews on Google
+        </a>
       </motion.div>
     </section>
   );

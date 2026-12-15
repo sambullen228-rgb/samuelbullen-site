@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import StickyMobileCTA from "./StickyMobileCTA";
 import UrgencyBanner from "./UrgencyBanner";
+import Testimonials from "./Testimonials";
 
 const BOOKING_URL = "https://book.squareup.com/appointments/4xn7zibkrm3la6/location/L0XM0F8NRHB11/services";
 const NEW_CLIENT_HAIRCUT_URL = "https://book.squareup.com/appointments/4xn7zibkrm3la6/location/L0XM0F8NRHB11/services/HHBKQ7WSRX4G2IQCL2PPL6JU";
@@ -282,6 +283,9 @@ export default function Home() {
             Book Now
           </a>
         </div>
+
+        {/* ── Google reviews ─────────────────────────────── */}
+        <Testimonials />
 
         {/* ── Services ─────────────────────────────────────── */}
         <section id="pricing" className="mx-auto max-w-7xl px-5 pb-12 pt-8 md:px-10 md:pt-12">
